@@ -10528,7 +10528,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 115.57 0)
+		(at 113.03 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10539,7 +10539,7 @@
 		(fields_autoplaced yes)
 		(uuid "36fec104-f821-459c-89c6-412bc7bc1ea4")
 		(property "Reference" "#PWR06"
-			(at 111.76 121.92 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10550,7 +10550,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 120.65 0)
+			(at 113.03 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10560,7 +10560,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 115.57 0)
+			(at 113.03 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10571,7 +10571,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 115.57 0)
+			(at 113.03 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10582,7 +10582,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 115.57 0)
+			(at 113.03 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12173,7 +12173,7 @@
 		(dnp no)
 		(uuid "761f774f-32f3-4724-99d4-7822da6986e7")
 		(property "Reference" "C2"
-			(at 125.73 111.76 0)
+			(at 124.714 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12184,7 +12184,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 125.73 114.3 0)
+			(at 124.714 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12722,7 +12722,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 111.76 110.49 0)
+		(at 113.03 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12733,7 +12733,7 @@
 		(fields_autoplaced yes)
 		(uuid "859b585a-48ed-45aa-ae46-e21f78b71926")
 		(property "Reference" "#PWR05"
-			(at 111.76 114.3 0)
+			(at 113.03 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12744,7 +12744,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 111.76 105.41 0)
+			(at 113.03 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12754,7 +12754,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 110.49 0)
+			(at 113.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12765,7 +12765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 110.49 0)
+			(at 113.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12776,7 +12776,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 111.76 110.49 0)
+			(at 113.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14356,7 +14356,7 @@
 	)
 	(symbol
 		(lib_id "CRGM Passive:C_Small")
-		(at 111.76 113.03 0)
+		(at 113.03 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14388,7 +14388,7 @@
 			)
 		)
 		(property "Footprint" "CRGM Passive:C_0603_1608Metric"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14399,7 +14399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 129.794 0)
+			(at 113.03 129.794 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14410,7 +14410,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 111.76 122.936 0)
+			(at 113.03 122.936 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14421,7 +14421,7 @@
 			)
 		)
 		(property "MN" "Samsung"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14432,7 +14432,7 @@
 			)
 		)
 		(property "MPN" "CL10B104KO8NNNC"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14443,7 +14443,7 @@
 			)
 		)
 		(property "Mouser" "187-CL10B104KO8NNNC"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14454,7 +14454,7 @@
 			)
 		)
 		(property "Digikey" "1276-1005-2-ND"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14465,7 +14465,7 @@
 			)
 		)
 		(property "LCSC" "C66501"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14476,7 +14476,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14487,7 +14487,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 111.76 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
