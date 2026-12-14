@@ -5432,7 +5432,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 156.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5443,7 +5443,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 156.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5465,7 +5465,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 156.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6215,7 +6215,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6226,7 +6226,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6248,7 +6248,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6579,7 +6579,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 140.97 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6590,7 +6590,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 140.97 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6612,7 +6612,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 140.97 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7924,7 +7924,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 1UF 16V X7R 0603"
 			(at 73.66 128.016 0)
 			(hide yes)
 			(show_name no)
@@ -9374,7 +9374,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 160.02 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9385,7 +9385,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 160.02 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9407,7 +9407,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 160.02 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9526,7 +9526,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 133.35 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9537,7 +9537,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 133.35 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9559,7 +9559,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 133.35 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9946,7 +9946,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9957,7 +9957,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9979,7 +9979,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10176,7 +10176,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10187,7 +10187,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10209,7 +10209,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10618,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 163.83 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10629,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 163.83 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10651,7 +10651,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 163.83 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12227,7 +12227,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 167.64 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12238,7 +12238,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 167.64 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12260,7 +12260,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 167.64 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12379,7 +12379,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 114.3 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12390,7 +12390,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 114.3 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12412,7 +12412,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 114.3 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12531,7 +12531,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 125.73 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12542,7 +12542,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 125.73 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12564,7 +12564,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 125.73 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12973,7 +12973,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 118.11 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12984,7 +12984,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 118.11 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13006,7 +13006,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 118.11 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13125,7 +13125,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 152.4 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13136,7 +13136,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 152.4 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13158,7 +13158,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 152.4 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13858,7 +13858,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 137.16 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13869,7 +13869,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 137.16 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13891,7 +13891,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 137.16 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14222,7 +14222,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 121.92 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14233,7 +14233,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 121.92 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14255,7 +14255,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 121.92 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14878,7 +14878,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14889,7 +14889,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14911,7 +14911,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)

@@ -6430,7 +6430,7 @@
 				)
 			)
 		)
-		(property "Mouser" "621-DESD3V3S1BL-7B"
+		(property "Mouser" "771-PESD3V3S1BLYL"
 			(at 101.092 152.146 0)
 			(hide yes)
 			(show_name no)
@@ -6441,7 +6441,7 @@
 				)
 			)
 		)
-		(property "MN" "FUXINSEMI"
+		(property "MN" "Nexperia"
 			(at 68.58 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6452,7 +6452,7 @@
 				)
 			)
 		)
-		(property "MPN" "LESD8D3.3CAT5G"
+		(property "MPN" "PESD3V3S1BLYL"
 			(at 68.58 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -12054,7 +12054,7 @@
 				)
 			)
 		)
-		(property "Value" "AZ1084-3.3"
+		(property "Value" "AZ1084C-3.3"
 			(at 77.8427 95.4348 0)
 			(show_name no)
 			(do_not_autoplace no)
