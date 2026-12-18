@@ -7536,7 +7536,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "-55℃~+125℃ 100uA@40V 1A 50V 680mV@1A Schottky Diode"
 			(at 167.64 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7603,6 +7603,17 @@
 			)
 		)
 		(property "Package" ""
+			(at 167.64 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C49287305"
 			(at 167.64 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -9245,6 +9256,28 @@
 				)
 			)
 		)
+		(property "LCSC1" "C52204443"
+			(at 165.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C94417"
+			(at 165.1 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4e9f1ccb-ced5-4e2a-9d35-8b89dc8ed5fd")
 		)
@@ -9402,6 +9435,28 @@
 			)
 		)
 		(property "Package" ""
+			(at 123.19 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC1" "C7467046"
+			(at 123.19 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C52037858"
 			(at 123.19 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9650,7 +9705,7 @@
 				)
 			)
 		)
-		(property "MPN" "WS2812C-2020-V1"
+		(property "MPN" "WS2812B-2020-V6"
 			(at 232.41 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9672,7 +9727,7 @@
 				)
 			)
 		)
-		(property "Mouser" ""
+		(property "Mouser" "485-4684"
 			(at 232.41 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9683,7 +9738,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2976072"
+		(property "LCSC" "C52917434"
 			(at 232.41 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9695,6 +9750,17 @@
 			)
 		)
 		(property "Package" ""
+			(at 232.41 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC1" "C2976072"
 			(at 232.41 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9967,7 +10033,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1UF 16V X7R 0603"
+		(property "Description" "16V 1uF X5R ±10% 0603 MLCC"
 			(at 30.48 171.196 0)
 			(hide yes)
 			(show_name no)
@@ -10011,7 +10077,7 @@
 				)
 			)
 		)
-		(property "MN" "HRE"
+		(property "MN" "Samsung"
 			(at 33.02 163.576 0)
 			(hide yes)
 			(show_name no)
@@ -10022,7 +10088,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KO8NNNC"
+		(property "MPN" "CL10A105KO8NNNC"
 			(at 23.622 157.988 0)
 			(hide yes)
 			(show_name no)
@@ -10055,7 +10121,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6119849"
+		(property "LCSC" "C1592"
 			(at 23.114 164.084 0)
 			(hide yes)
 			(show_name no)
@@ -10067,6 +10133,17 @@
 			)
 		)
 		(property "Package" ""
+			(at 30.48 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C6119849"
 			(at 30.48 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10820,7 +10897,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1UF 16V X7R 0603"
+		(property "Description" "16V 1uF X5R ±10% 0603 MLCC"
 			(at 198.12 119.126 0)
 			(hide yes)
 			(show_name no)
@@ -10831,7 +10908,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6119849"
+		(property "LCSC" "C1592"
 			(at 190.754 112.014 0)
 			(hide yes)
 			(show_name no)
@@ -10842,7 +10919,7 @@
 				)
 			)
 		)
-		(property "MN" "HRE"
+		(property "MN" "Samsung"
 			(at 200.66 111.506 0)
 			(hide yes)
 			(show_name no)
@@ -10853,7 +10930,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KO8NNNC"
+		(property "MPN" "CL10A105KO8NNNC"
 			(at 191.262 105.918 0)
 			(hide yes)
 			(show_name no)
@@ -10898,6 +10975,17 @@
 			)
 		)
 		(property "Package" ""
+			(at 198.12 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C6119849"
 			(at 198.12 109.22 0)
 			(hide yes)
 			(show_name no)

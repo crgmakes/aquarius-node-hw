@@ -7924,7 +7924,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1UF 16V X7R 0603"
+		(property "Description" "16V 1uF X5R ±10% 0603 MLCC"
 			(at 73.66 128.016 0)
 			(hide yes)
 			(show_name no)
@@ -7935,7 +7935,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6119849"
+		(property "LCSC" "C1592"
 			(at 73.66 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7946,7 +7946,7 @@
 				)
 			)
 		)
-		(property "MN" "HRE"
+		(property "MN" "Samsung"
 			(at 73.66 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7957,7 +7957,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KO8NNNC"
+		(property "MPN" "CL10A105KO8NNNC"
 			(at 73.66 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8002,6 +8002,17 @@
 			)
 		)
 		(property "Package" ""
+			(at 73.66 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC2" "C6119849"
 			(at 73.66 118.11 0)
 			(hide yes)
 			(show_name no)
